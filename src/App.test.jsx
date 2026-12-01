@@ -28,6 +28,7 @@ describe('App', () => {
     expect(screen.queryByText(/Coming Soon/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/Apply to Speak/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/GDG Sydney/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Hybrid/i)).not.toBeInTheDocument();
   });
 
   it('renders both featured speakers, their sessions, photos, and LinkedIn link', () => {
@@ -108,7 +109,7 @@ describe('App', () => {
       configurable: true,
     });
     render(<App />);
-    const mapsLink = screen.getByText(/Volta, 1800 Argyle St, Halifax & Virtual/i).closest('a');
+    const mapsLink = screen.getByText(/Volta, 1800 Argyle St, Halifax/i).closest('a');
     expect(mapsLink).toHaveAttribute('href', 'https://maps.app.goo.gl/ZworZ4NuEP5fghMo6');
   });
 
@@ -119,7 +120,7 @@ describe('App', () => {
       configurable: true,
     });
     render(<App />);
-    const mapsLink = screen.getByText(/Volta, 1800 Argyle St, Halifax & Virtual/i).closest('a');
+    const mapsLink = screen.getByText(/Volta, 1800 Argyle St, Halifax/i).closest('a');
     expect(mapsLink).toHaveAttribute('href', 'https://maps.apple/p/6uG9ZR9Q7Y.8AQ');
   });
 });

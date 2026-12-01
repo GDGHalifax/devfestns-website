@@ -12,8 +12,8 @@ export const EVENT_DETAILS = {
   date: 'Saturday, Dec 5, 2026',
   fullDate: 'Saturday, December 5, 2026',
   time: '10:00 AM – 4:00 PM AST',
-  format: 'Hybrid Event · Free Registration',
-  locationLabel: 'Volta, 1800 Argyle St, Halifax & Virtual',
+  format: 'Free Registration',
+  locationLabel: 'Volta, 1800 Argyle St, Halifax',
   appleMapsUrl: 'https://maps.apple/p/6uG9ZR9Q7Y.8AQ',
   googleMapsUrl: 'https://maps.app.goo.gl/ZworZ4NuEP5fghMo6',
   aboutParagraphs: [
