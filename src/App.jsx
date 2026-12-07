@@ -70,12 +70,12 @@ function App() {
             </nav>
 
             <a
-              href={EVENT_DETAILS.rsvpUrl}
+              href={EVENT_DETAILS.chapterUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 rounded-md font-medium text-white bg-google-blue hover:bg-[#3367d6] transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-google-blue"
             >
-              RSVP Now
+              Join GDG Halifax
             </a>
           </div>
         </div>
@@ -84,7 +84,7 @@ function App() {
       <main>
         {/* Hero Section */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 text-center">
-          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-blue-50 text-google-blue text-sm font-semibold mb-6 border border-blue-100">
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-green-50 text-google-green text-sm font-semibold mb-6 border border-green-100">
             {EVENT_DETAILS.format}
           </div>
 
@@ -168,12 +168,12 @@ function App() {
 
           <div className="mt-12 px-4 sm:px-0 flex flex-col sm:flex-row justify-center items-center gap-4">
             <a
-              href={EVENT_DETAILS.rsvpUrl}
+              href={EVENT_DETAILS.chapterUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 border border-transparent text-lg font-bold rounded-md text-white bg-google-blue hover:bg-[#3367d6] focus:outline-none focus:ring-4 focus:ring-google-blue/30 transition-all shadow-md hover:shadow-lg"
             >
-              RSVP Now
+              Join GDG Halifax
               <svg
                 className="ml-2 -mr-1 w-5 h-5"
                 fill="none"
@@ -250,7 +250,7 @@ function App() {
                 Featured Speakers
               </h2>
               <p className="text-lg text-slate-600">
-                Learn directly from industry leaders and Google Developer Experts building
+                Industry leaders and Google Developer Experts who shared insights on building
                 production AI and agentic systems.
               </p>
             </div>
@@ -403,7 +403,7 @@ function App() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-md text-white bg-google-blue hover:bg-[#3367d6] focus:outline-none focus:ring-4 focus:ring-google-blue/30 transition-all shadow-md hover:shadow-lg"
               >
-                Reserve Your Free Spot
+                View Event Page
               </a>
             </div>
           </div>
@@ -417,7 +417,7 @@ function App() {
                 Meet the Organizers
               </h2>
               <p className="text-lg text-slate-600">
-                DevFest 2026: Nova Scotia Edition is organized by the {EVENT_DETAILS.organizer} team.
+                DevFest 2026: Nova Scotia Edition was organized by the {EVENT_DETAILS.organizer} team.
               </p>
             </div>
 
@@ -481,7 +481,7 @@ function App() {
               }}
               className="inline-flex items-center px-6 py-3 border-2 border-slate-300 text-base font-bold rounded-md text-slate-700 bg-transparent hover:bg-slate-100 hover:border-slate-400 focus:outline-none focus:ring-4 focus:ring-slate-100 transition-all cursor-pointer"
             >
-              Become a Sponsor
+              Sponsor Future Events
             </button>
           </div>
         </section>

@@ -4,31 +4,42 @@ import App from './App';
 
 const EVENT_URL =
   'https://gdg.community.dev/events/details/google-gdg-halifax-presents-devfest-2026-nova-scotia-edition/';
+const CHAPTER_URL = 'https://gdg.community.dev/gdg-halifax/';
 
 describe('App', () => {
-  it('renders the DevFest 2026 event title, date, time, and GDG Halifax branding', () => {
+  it('renders the DevFest 2026 event title, date, time, recap badge, and GDG Halifax branding', () => {
     render(<App />);
     expect(screen.getAllByText(/DevFest 2026: Nova Scotia Edition/i).length).toBeGreaterThan(0);
+    expect(screen.getByText(/Event Recap · Thank You for Joining Us!/i)).toBeInTheDocument();
     expect(screen.getByText(/Saturday, Dec 5, 2026/i)).toBeInTheDocument();
     expect(screen.getAllByText(/10:00 AM – 4:00 PM AST/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/GDG Halifax/i).length).toBeGreaterThan(0);
   });
 
-  it('links RSVP Now buttons to the canonical GDG Halifax event page', () => {
+  it('links Join GDG Halifax buttons to the chapter page and Event Page links to the canonical event page', () => {
     render(<App />);
-    const rsvpButtons = screen.getAllByRole('link', { name: /RSVP Now/i });
-    expect(rsvpButtons.length).toBeGreaterThan(0);
-    rsvpButtons.forEach((button) => {
-      expect(button).toHaveAttribute('href', EVENT_URL);
+    const joinButtons = screen.getAllByRole('link', { name: /Join GDG Halifax/i });
+    expect(joinButtons.length).toBeGreaterThan(0);
+    joinButtons.forEach((button) => {
+      expect(button).toHaveAttribute('href', CHAPTER_URL);
+    });
+
+    const eventPageLinks = screen.getAllByRole('link', { name: /Event Page/i });
+    expect(eventPageLinks.length).toBeGreaterThan(0);
+    eventPageLinks.forEach((link) => {
+      expect(link).toHaveAttribute('href', EVENT_URL);
     });
   });
 
-  it('does not render stale placeholder or old co-host copy', () => {
+  it('does not render stale placeholder, old co-host copy, or pre-event RSVP copy', () => {
     render(<App />);
     expect(screen.queryByText(/Coming Soon/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/Apply to Speak/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/GDG Sydney/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/Hybrid/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/RSVP Now/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Reserve Your Free Spot/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Free Registration/i)).not.toBeInTheDocument();
   });
 
   it('renders both featured speakers, their sessions, photos, and LinkedIn link', () => {
@@ -88,13 +99,13 @@ describe('App', () => {
     expect(partnerLink).toHaveAttribute('href', 'https://www.immigratr.com');
   });
 
-  it('handles Become a Sponsor button click', () => {
+  it('handles Sponsor Future Events button click', () => {
     const originalLocation = window.location;
     delete window.location;
     window.location = { href: '' };
 
     render(<App />);
-    const sponsorButton = screen.getByText(/Become a Sponsor/i);
+    const sponsorButton = screen.getByText(/Sponsor Future Events/i);
     sponsorButton.click();
 
     expect(window.location.href).toBe('mailto:gdghalifax@gmail.com');

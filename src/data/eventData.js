@@ -12,14 +12,14 @@ export const EVENT_DETAILS = {
   date: 'Saturday, Dec 5, 2026',
   fullDate: 'Saturday, December 5, 2026',
   time: '10:00 AM – 4:00 PM AST',
-  format: 'Free Registration',
+  format: 'Event Recap · Thank You for Joining Us!',
   locationLabel: 'Volta, 1800 Argyle St, Halifax',
   appleMapsUrl: 'https://maps.apple/p/6uG9ZR9Q7Y.8AQ',
   googleMapsUrl: 'https://maps.app.goo.gl/ZworZ4NuEP5fghMo6',
   aboutParagraphs: [
-    'Join GDG Halifax for an inspiring full day of tech discovery at DevFest 2026: Nova Scotia Edition! Connect with fellow developers, students, and builders across the province as we explore the latest breakthroughs in Google’s AI and Cloud stack.',
-    'Through technical deep dives and live demonstrations, you’ll learn how to scale enterprise agentic workflows with Google’s Agent Development Kit (ADK) and Model Context Protocol (MCP), and build real-time multimodal voice and text assistants with Gemini 2.0 and the Multimodal Live API on Vertex AI.',
-    "Don't miss this opportunity to expand your network, dive into new tools, and help shape the future of tech in Halifax!",
+    'Thank you for making DevFest 2026: Nova Scotia Edition a tremendous success! GDG Halifax brought together developers, students, and builders from across the province at Volta for an inspiring full day of tech discovery in Google’s AI and Cloud stack.',
+    'Through technical deep dives and live demonstrations, attendees explored how to scale enterprise agentic workflows with Google’s Agent Development Kit (ADK) and Model Context Protocol (MCP), and how to build real-time multimodal voice and text assistants with Gemini 2.0 and the Multimodal Live API on Vertex AI.',
+    'A huge thank you to our speakers, organizers, community partners, and everyone who joined us to connect, learn, and help shape the future of tech in Halifax. Stay connected with GDG Halifax for upcoming events!',
   ],
   tags: ['AI', 'AI Studio', 'DevFest', 'Google Cloud', 'Workshop / Hands-On'],
 };
@@ -29,7 +29,7 @@ export const TRACKS = [
     id: 'build',
     title: 'Build',
     description:
-      'Explore the latest frameworks, tools, and platforms—including Gemini 2.0, Vertex AI, and Google’s Agent Development Kit (ADK)—that empower developers to create robust applications in the agentic era.',
+      'Explored the latest frameworks, tools, and platforms—including Gemini 2.0, Vertex AI, and Google’s Agent Development Kit (ADK)—that empower developers to create robust applications in the agentic era.',
     iconBg: 'bg-blue-50',
     iconDot: 'bg-google-blue',
   },
@@ -37,7 +37,7 @@ export const TRACKS = [
     id: 'secure',
     title: 'Secure',
     description:
-      'Learn best practices for safeguarding enterprise agentic workflows, data, and users with governed access via Model Context Protocol (MCP) and multi-layer AI security defenses.',
+      'Covered best practices for safeguarding enterprise agentic workflows, data, and users with governed access via Model Context Protocol (MCP) and multi-layer AI security defenses.',
     iconBg: 'bg-red-50',
     iconDot: 'bg-google-red',
   },
@@ -45,7 +45,7 @@ export const TRACKS = [
     id: 'scale',
     title: 'Scale',
     description:
-      'Discover real-world strategies and architectures for scaling generative AI and multimodal RAG systems to serve thousands of users efficiently and reliably.',
+      'Discovered real-world strategies and architectures for scaling generative AI and multimodal RAG systems to serve thousands of users efficiently and reliably.',
     iconBg: 'bg-yellow-50',
     iconDot: 'bg-google-yellow',
   },
