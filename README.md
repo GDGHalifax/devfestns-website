@@ -11,10 +11,11 @@
 [![Known Vulnerabilities](https://snyk.io/test/github/GDGHalifax/devfestns-website/badge.svg)](https://snyk.io/test/github/GDGHalifax/devfestns-website)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-Official website for **DevFest 2026: Nova Scotia Edition**, hosted by **GDG Halifax** on Saturday, December 5, 2026 (10:00 AM – 4:00 PM AST) at Volta in Halifax. Explore enterprise agentic workflows with Google’s Agent Development Kit (ADK) and Model Context Protocol (MCP), and real-time multimodal assistants with Gemini 2.0 and the Multimodal Live API on Vertex AI.
+Official website for **DevFest 2026: Nova Scotia Edition**, hosted by **GDG Halifax** on Saturday, December 5, 2026 (10:00 AM – 4:00 PM AST) at Volta in Halifax. Thank you to everyone who made the event a success!
 
 🌐 **Live Site:** [devfestns.com](https://devfestns.com)
-🎟️ **RSVP Here:** [GDG Community Event Page](https://gdg.community.dev/events/details/google-gdg-halifax-presents-devfest-2026-nova-scotia-edition/)
+📅 **Event Page:** [GDG Community Event Page](https://gdg.community.dev/events/details/google-gdg-halifax-presents-devfest-2026-nova-scotia-edition/)
+👥 **GDG Halifax Chapter:** [gdg.community.dev/gdg-halifax](https://gdg.community.dev/gdg-halifax/)
 
 ## Local Development
 
